@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_9a9f98604a66c5d5067127e3a9d2a040 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_9a9f98604a66c5d5067127e3a9d2a040" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_9a9f98604a66c5d5067127e3a9d2a040 = L.map(
+                "map_9a9f98604a66c5d5067127e3a9d2a040",
+                {
+                    center: [7.390888888888881, 3.8991666666666616],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 11,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+            L.control.scale().addTo(map_9a9f98604a66c5d5067127e3a9d2a040);
+
+            
+
+        
+    
+            var tile_layer_9f6249d9fb516b9d2de5aac8795c62ee = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_9f6249d9fb516b9d2de5aac8795c62ee.addTo(map_9a9f98604a66c5d5067127e3a9d2a040);
+        
+    
+            var marker_c4bfdf054f448b20335cb4d92095529b = L.marker(
+                [7.36694444444444, 3.93055555555555],
+                {
+}
+            ).addTo(map_9a9f98604a66c5d5067127e3a9d2a040);
+        
+    
+            var icon_57c65eb4def48675abff9ad64726e81d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "exclamation-triangle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_758764dd8257cedfb743d09d29ad9c11 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_e72c58ae06986dc6b27ac2f72b37c866 = $(`<div id="html_e72c58ae06986dc6b27ac2f72b37c866" style="width: 100.0%; height: 100.0%;">     <b>ID: 82354</b><br>     <b>SUSCEP:</b> Very_High<br>     <b>Slope:</b> 67.42 derajat<br>     <b>Rainfall:</b> 65.16 mm<br>     <b>TWI:</b> -3.58<br>     </div>`)[0];
+                popup_758764dd8257cedfb743d09d29ad9c11.setContent(html_e72c58ae06986dc6b27ac2f72b37c866);
+            
+        
+
+        marker_c4bfdf054f448b20335cb4d92095529b.bindPopup(popup_758764dd8257cedfb743d09d29ad9c11)
+        ;
+
+        
+    
+    
+            marker_c4bfdf054f448b20335cb4d92095529b.bindTooltip(
+                `<div>
+                     SUSCEP: Very_High
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_c4bfdf054f448b20335cb4d92095529b.setIcon(icon_57c65eb4def48675abff9ad64726e81d);
+            
+    
+            var marker_89f90ed25e6f297981aa41105740bdbe = L.marker(
+                [7.39472222222221, 3.89333333333333],
+                {
+}
+            ).addTo(map_9a9f98604a66c5d5067127e3a9d2a040);
+        
+    
+            var icon_44a5c45aa10bb0a57627be79e3ec87d4 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "exclamation-triangle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_9ba7a3f420bd5be5468d1290097e8490 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_43916632b0cc299242319c7ab21995bc = $(`<div id="html_43916632b0cc299242319c7ab21995bc" style="width: 100.0%; height: 100.0%;">     <b>ID: 43777</b><br>     <b>SUSCEP:</b> High<br>     <b>Slope:</b> 46.69 derajat<br>     <b>Rainfall:</b> 76.86 mm<br>     <b>TWI:</b> -8.25<br>     </div>`)[0];
+                popup_9ba7a3f420bd5be5468d1290097e8490.setContent(html_43916632b0cc299242319c7ab21995bc);
+            
+        
+
+        marker_89f90ed25e6f297981aa41105740bdbe.bindPopup(popup_9ba7a3f420bd5be5468d1290097e8490)
+        ;
+
+        
+    
+    
+            marker_89f90ed25e6f297981aa41105740bdbe.bindTooltip(
+                `<div>
+                     SUSCEP: High
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_89f90ed25e6f297981aa41105740bdbe.setIcon(icon_44a5c45aa10bb0a57627be79e3ec87d4);
+            
+    
+            var marker_9ecf92bd588a3bb00fb5d6fa0673f905 = L.marker(
+                [7.42416666666666, 3.91416666666666],
+                {
+}
+            ).addTo(map_9a9f98604a66c5d5067127e3a9d2a040);
+        
+    
+            var icon_d5123eb600829f9a47bdaed898409b37 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "exclamation-triangle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_801fa43fcecae030f9ee3a2b3f2873ab = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_8ba2c0ce21a47f4a93de6e5606c2f75f = $(`<div id="html_8ba2c0ce21a47f4a93de6e5606c2f75f" style="width: 100.0%; height: 100.0%;">     <b>ID: 10365</b><br>     <b>SUSCEP:</b> No_Flood<br>     <b>Slope:</b> 71.23 derajat<br>     <b>Rainfall:</b> 81.33 mm<br>     <b>TWI:</b> -9.27<br>     </div>`)[0];
+                popup_801fa43fcecae030f9ee3a2b3f2873ab.setContent(html_8ba2c0ce21a47f4a93de6e5606c2f75f);
+            
+        
+
+        marker_9ecf92bd588a3bb00fb5d6fa0673f905.bindPopup(popup_801fa43fcecae030f9ee3a2b3f2873ab)
+        ;
+
+        
+    
+    
+            marker_9ecf92bd588a3bb00fb5d6fa0673f905.bindTooltip(
+                `<div>
+                     SUSCEP: No_Flood
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_9ecf92bd588a3bb00fb5d6fa0673f905.setIcon(icon_d5123eb600829f9a47bdaed898409b37);
+            
+    
+            var marker_4343c5e074f3021843d439c4cf288df8 = L.marker(
+                [7.41777777777777, 3.91111111111111],
+                {
+}
+            ).addTo(map_9a9f98604a66c5d5067127e3a9d2a040);
+        
+    
+            var icon_fb035ce7ec6b8d03c8d6ba545d194ccf = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "exclamation-triangle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a7181814a7bd646a36f77bb32277961a = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_fe5166955413077eab4a12f22153fd0f = $(`<div id="html_fe5166955413077eab4a12f22153fd0f" style="width: 100.0%; height: 100.0%;">     <b>ID: 16319</b><br>     <b>SUSCEP:</b> No_Flood<br>     <b>Slope:</b> 70.67 derajat<br>     <b>Rainfall:</b> 66.04 mm<br>     <b>TWI:</b> -9.24<br>     </div>`)[0];
+                popup_a7181814a7bd646a36f77bb32277961a.setContent(html_fe5166955413077eab4a12f22153fd0f);
+            
+        
+
+        marker_4343c5e074f3021843d439c4cf288df8.bindPopup(popup_a7181814a7bd646a36f77bb32277961a)
+        ;
+
+        
+    
+    
+            marker_4343c5e074f3021843d439c4cf288df8.bindTooltip(
+                `<div>
+                     SUSCEP: No_Flood
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_4343c5e074f3021843d439c4cf288df8.setIcon(icon_fb035ce7ec6b8d03c8d6ba545d194ccf);
+            
+    
+            var marker_160f0526736a542634786aa604edbc9a = L.marker(
+                [7.35083333333333, 3.84666666666666],
+                {
+}
+            ).addTo(map_9a9f98604a66c5d5067127e3a9d2a040);
+        
+    
+            var icon_7abe3123ab4d395acf056ad7ec07ffcf = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "exclamation-triangle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_fd588e09b6c55fccc3bf8214af5dece3 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_dcff91b7775778a9aece9c1055d067ba = $(`<div id="html_dcff91b7775778a9aece9c1055d067ba" style="width: 100.0%; height: 100.0%;">     <b>ID: 104596</b><br>     <b>SUSCEP:</b> High<br>     <b>Slope:</b> 60.98 derajat<br>     <b>Rainfall:</b> 63.09 mm<br>     <b>TWI:</b> -7.68<br>     </div>`)[0];
+                popup_fd588e09b6c55fccc3bf8214af5dece3.setContent(html_dcff91b7775778a9aece9c1055d067ba);
+            
+        
+
+        marker_160f0526736a542634786aa604edbc9a.bindPopup(popup_fd588e09b6c55fccc3bf8214af5dece3)
+        ;
+
+        
+    
+    
+            marker_160f0526736a542634786aa604edbc9a.bindTooltip(
+                `<div>
+                     SUSCEP: High
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_160f0526736a542634786aa604edbc9a.setIcon(icon_7abe3123ab4d395acf056ad7ec07ffcf);
+            
+</script>
+</html>
